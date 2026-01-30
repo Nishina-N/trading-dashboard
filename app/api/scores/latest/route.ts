@@ -27,8 +27,9 @@ export async function GET(request: NextRequest) {
     });
   } catch (error) {
     console.error('Error fetching scores:', error);
+    const errorMessage = error instanceof Error ? error.message : 'Unknown error';
     return Response.json(
-      { error: 'Internal Server Error', details: error.message },
+      { error: 'Internal Server Error', details: errorMessage },
       { status: 500 }
     );
   }
