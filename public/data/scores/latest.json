@@ -1,0 +1,48 @@
+{
+  "date": "2026-01-29",
+  "scores": [
+    {
+      "ticker": "AAPL",
+      "rs": 50,
+      "rrs": -1.5,
+      "rank": 1
+    },
+    {
+      "ticker": "MSFT",
+      "rs": 55,
+      "rrs": -1,
+      "rank": 2
+    },
+    {
+      "ticker": "GOOGL",
+      "rs": 60,
+      "rrs": -0.5,
+      "rank": 3
+    },
+    {
+      "ticker": "AMZN",
+      "rs": 65,
+      "rrs": 0,
+      "rank": 4
+    },
+    {
+      "ticker": "NVDA",
+      "rs": 70,
+      "rrs": 0.5,
+      "rank": 5
+    },
+    {
+      "ticker": "TSLA",
+      "rs": 75,
+      "rrs": 1,
+      "rank": 6
+    },
+    {
+      "ticker": "META",
+      "rs": 80,
+      "rrs": 1.5,
+      "rank": 7
+    }
+  ],
+  "totalStocks": 7
+}

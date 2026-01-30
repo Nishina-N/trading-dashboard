@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local data (development only)
+# public/data/ はGitに含める（開発用モック）
+
+# Wrangler
+.wrangler/
+.dev.vars
